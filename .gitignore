@@ -2,3 +2,4 @@ node_modules
 .env
 healio-frontend/node_modules
 healio-server/node_modules
+test/
