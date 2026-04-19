@@ -1,0 +1,7 @@
+The controller's only job now is to:
+
+Receive the request.
+
+Pass the data to the service.
+
+Return the JSON response or pass errors to the next() middleware.
